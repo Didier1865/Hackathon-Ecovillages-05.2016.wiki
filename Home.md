@@ -1,4 +1,4 @@
-Nous vous proposons cet espace pour la mise à disposition des datas et informations liées au hackathon.
+Espace à disposition pour la mise en ligne des datas et informations liées au hackathon.
 
 Page web de l'association : http://www.eco-villages.ch/forum/hackathon-2016
 
