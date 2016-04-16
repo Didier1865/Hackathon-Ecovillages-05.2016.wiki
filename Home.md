@@ -15,17 +15,17 @@ http://www.tpc.ch/site/  sont partenaires de l'association Ecovillages et nous o
 http://www.rcsmobility.com/ est partenaire et sponsor du hackathon, et à développer le logiciel synthèse, qui permet notamment de gérer les horaires des transports publics de Suisse Romande (en construction).
 
 
-### Data Set venant du hackathon partenaire à Sierre
-http://hes-so-2016.sparkboard.com/ est organisé par la HES-SO, et Alexandre Cotting a pu rassembler de nombreuses informations à proposer au concours, notamment sur le canton du Valais. Ces datas sont cependant soumis à un NDA, il sera donc potentiellement possible d’y accéder uniquement le jour de la manifestation.
+### Data Set du hackathon partenaire
+http://hes-so-2016.sparkboard.com/ est organisé par la HES-SO à Sierre, et Alexandre Cotting a pu rassembler de nombreuses informations à proposer au concours, notamment sur le canton du Valais. Ces datas sont cependant soumis à un NDA, il sera donc potentiellement possible d’y accéder uniquement le jour de la manifestation.
 
 
-### Divers liens pouvant amener à trouver des informations ouvertes
+### Divers liens pour trouver des informations
 * http://wiki.openstreetmap.org/wiki/Main_Page
 * http://www.bfs.admin.ch/bfs/portal/fr/index/themen/11.html
 * http://www.litra.ch/fr/Chiffres-et-des-faits/Les-transports-en-chiffres
 
 
-### Divers liens et projets pouvant apporter des perspectives
+### Divers liens et projets proposant des perspectives
 * Sharoo - https://sharoo.com/fr/
 * Catchacar - https://www.catch-a-car.ch/ 
 * Yo!car - http://yocar.ch/ 
